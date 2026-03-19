@@ -1,0 +1,41 @@
+# Production Requirements for Ajan Sistemi API
+# =============================================
+
+# Core dependencies
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Web Framework
+Flask>=3.0.0
+flask-cors>=4.0.0
+
+# Production WSGI Server
+gunicorn>=21.2.0
+gevent>=23.9.1
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Security
+flask-limiter>=3.5.0
+werkzeug>=3.0.0
+
+# Monitoring & Logging
+python-json-logger>=2.0.7
+
+# Optional: Database drivers
+# psycopg2-binary>=2.9.9  # PostgreSQL
+# pymysql>=1.1.0  # MySQL
+
+# Optional: Cloud storage
+# boto3>=1.34.0  # AWS S3
+# google-cloud-storage>=2.14.0  # Google Cloud Storage
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Code quality
+black>=23.12.0
+flake8>=6.1.0

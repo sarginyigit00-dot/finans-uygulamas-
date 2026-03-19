@@ -1,0 +1,70 @@
+# Vercel Ignore File
+# Files and directories to exclude from deployment
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Logs
+*.log
+logs/
+ajan*_log_*.txt
+api_log_*.txt
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+backups/
+
+# Reports
+reports/
+demo_reports/
+
+# Test files
+test_*.py
+demo_*.py
+quick_test.py
+
+# Development
+.env
+.env.local
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation (optional - remove if you want to deploy docs)
+README.md
+QUICKSTART.md
+RUN_DEMO.md
+
+# Launcher scripts (not needed in production)
+launcher.py
+start_launcher.bat
